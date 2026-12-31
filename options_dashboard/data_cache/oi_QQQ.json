@@ -1,11 +1,11 @@
 {
   "model": "OI",
   "ticker": "QQQ",
-  "spot": 669.55,
+  "spot": 662.55,
   "expirations_used": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
   ],
   "weights_used": [
     0.5,
@@ -13,223 +13,223 @@
     0.2
   ],
   "search_range": [
-    639.55,
-    699.55
+    632.55,
+    692.55
   ],
-  "key_level": 670.0,
+  "key_level": 663.0,
   "top_resistances": [
     {
+      "strike": 665.0,
+      "weighted_open_interest": 4900.0,
+      "total_open_interest": 10415,
+      "weighted_volume": 94071.5,
+      "total_volume": 199203.0
+    },
+    {
+      "strike": 669.0,
+      "weighted_open_interest": 3218.2,
+      "total_open_interest": 6760,
+      "weighted_volume": 39658.9,
+      "total_volume": 82575.0
+    },
+    {
       "strike": 670.0,
-      "weighted_open_interest": 3822.7,
-      "total_open_interest": 12284,
-      "weighted_volume": 187463.2,
-      "total_volume": 404415.0
+      "weighted_open_interest": 8071.0,
+      "total_open_interest": 18554,
+      "weighted_volume": 60968.2,
+      "total_volume": 132755.0
+    },
+    {
+      "strike": 672.0,
+      "weighted_open_interest": 2464.7,
+      "total_open_interest": 5970,
+      "weighted_volume": 32806.0,
+      "total_volume": 67669.0
+    },
+    {
+      "strike": 673.0,
+      "weighted_open_interest": 2849.5,
+      "total_open_interest": 6808,
+      "weighted_volume": 16159.6,
+      "total_volume": 35217.0
     },
     {
       "strike": 674.0,
-      "weighted_open_interest": 2481.2,
-      "total_open_interest": 7069,
-      "weighted_volume": 92676.7,
-      "total_volume": 195508.0
+      "weighted_open_interest": 4078.6,
+      "total_open_interest": 10294,
+      "weighted_volume": 14042.2,
+      "total_volume": 29995.0
     },
     {
       "strike": 675.0,
-      "weighted_open_interest": 8437.0,
-      "total_open_interest": 24021,
-      "weighted_volume": 112921.1,
-      "total_volume": 251787.0
+      "weighted_open_interest": 10901.9,
+      "total_open_interest": 23731,
+      "weighted_volume": 15510.6,
+      "total_volume": 35522.0
     },
     {
       "strike": 676.0,
-      "weighted_open_interest": 3453.5,
-      "total_open_interest": 8822,
-      "weighted_volume": 92312.1,
-      "total_volume": 196324.0
+      "weighted_open_interest": 3461.4,
+      "total_open_interest": 8097,
+      "weighted_volume": 8712.6,
+      "total_volume": 19211.0
     },
     {
       "strike": 677.0,
-      "weighted_open_interest": 4331.1,
-      "total_open_interest": 10817,
-      "weighted_volume": 121322.2,
-      "total_volume": 255770.0
+      "weighted_open_interest": 4126.7,
+      "total_open_interest": 9107,
+      "weighted_volume": 6695.6,
+      "total_volume": 14831.0
     },
     {
-      "strike": 679.0,
-      "weighted_open_interest": 3871.4,
-      "total_open_interest": 9159,
-      "weighted_volume": 48331.2,
-      "total_volume": 102842.0
+      "strike": 678.0,
+      "weighted_open_interest": 3707.2,
+      "total_open_interest": 8065,
+      "weighted_volume": 4910.0,
+      "total_volume": 12039.0
     },
     {
       "strike": 680.0,
-      "weighted_open_interest": 12792.9,
-      "total_open_interest": 37203,
-      "weighted_volume": 61340.9,
-      "total_volume": 149145.0
-    },
-    {
-      "strike": 681.0,
-      "weighted_open_interest": 1940.2,
-      "total_open_interest": 4840,
-      "weighted_volume": 14224.9,
-      "total_volume": 32811.0
-    },
-    {
-      "strike": 682.0,
-      "weighted_open_interest": 2603.3,
-      "total_open_interest": 6248,
-      "weighted_volume": 16396.3,
-      "total_volume": 37236.0
+      "weighted_open_interest": 13235.5,
+      "total_open_interest": 28985,
+      "weighted_volume": 7945.7,
+      "total_volume": 19236.0
     },
     {
       "strike": 685.0,
-      "weighted_open_interest": 5419.5,
-      "total_open_interest": 16004,
-      "weighted_volume": 10821.4,
-      "total_volume": 31485.0
+      "weighted_open_interest": 6180.2,
+      "total_open_interest": 14856,
+      "weighted_volume": 4763.2,
+      "total_volume": 10947.0
     },
     {
       "strike": 688.0,
-      "weighted_open_interest": 3258.8,
-      "total_open_interest": 11902,
-      "weighted_volume": 3962.2,
-      "total_volume": 10632.0
+      "weighted_open_interest": 3789.8,
+      "total_open_interest": 10756,
+      "weighted_volume": 780.1,
+      "total_volume": 2218.0
     },
     {
       "strike": 690.0,
-      "weighted_open_interest": 5810.5,
-      "total_open_interest": 17468,
-      "weighted_volume": 2663.8,
-      "total_volume": 9003.0
+      "weighted_open_interest": 6632.3,
+      "total_open_interest": 14903,
+      "weighted_volume": 604.0,
+      "total_volume": 1667.0
     },
     {
       "strike": 691.0,
-      "weighted_open_interest": 2418.2,
-      "total_open_interest": 6720,
-      "weighted_volume": 987.5,
-      "total_volume": 3126.0
-    },
-    {
-      "strike": 693.0,
-      "weighted_open_interest": 4340.599999999999,
-      "total_open_interest": 14046,
-      "weighted_volume": 1411.6,
-      "total_volume": 3736.0
-    },
-    {
-      "strike": 695.0,
-      "weighted_open_interest": 4982.8,
-      "total_open_interest": 14441,
-      "weighted_volume": 874.5,
-      "total_volume": 2905.0
+      "weighted_open_interest": 2412.2,
+      "total_open_interest": 5035,
+      "weighted_volume": 366.7,
+      "total_volume": 1031.0
     }
   ],
   "top_supports": [
     {
-      "strike": 669.0,
-      "weighted_open_interest": 1949.6999999999998,
-      "total_open_interest": 5158,
-      "weighted_volume": 156885.6,
-      "total_volume": 328898.0
-    },
-    {
-      "strike": 667.0,
-      "weighted_open_interest": 1951.8,
-      "total_open_interest": 5440,
-      "weighted_volume": 145746.6,
-      "total_volume": 305920.0
-    },
-    {
-      "strike": 666.0,
-      "weighted_open_interest": 1578.7,
-      "total_open_interest": 4202,
-      "weighted_volume": 131431.0,
-      "total_volume": 279081.0
-    },
-    {
-      "strike": 665.0,
-      "weighted_open_interest": 5706.2,
-      "total_open_interest": 16903,
-      "weighted_volume": 95684.6,
-      "total_volume": 210247.0
-    },
-    {
-      "strike": 663.0,
-      "weighted_open_interest": 1725.4,
-      "total_open_interest": 4985,
-      "weighted_volume": 31838.5,
-      "total_volume": 70601.0
-    },
-    {
       "strike": 662.0,
-      "weighted_open_interest": 2370.7,
-      "total_open_interest": 5803,
-      "weighted_volume": 19562.6,
-      "total_volume": 45848.0
+      "weighted_open_interest": 2454.1,
+      "total_open_interest": 5861,
+      "weighted_volume": 82655.4,
+      "total_volume": 170823.0
     },
     {
       "strike": 661.0,
-      "weighted_open_interest": 2955.6,
-      "total_open_interest": 9073,
-      "weighted_volume": 10992.4,
-      "total_volume": 25461.0
+      "weighted_open_interest": 4305.8,
+      "total_open_interest": 9011,
+      "weighted_volume": 105587.7,
+      "total_volume": 217397.0
     },
     {
       "strike": 660.0,
-      "weighted_open_interest": 5812.3,
-      "total_open_interest": 18666,
-      "weighted_volume": 29836.2,
-      "total_volume": 74943.0
+      "weighted_open_interest": 9226.6,
+      "total_open_interest": 22246,
+      "weighted_volume": 194586.4,
+      "total_volume": 406970.0
+    },
+    {
+      "strike": 659.0,
+      "weighted_open_interest": 2684.4,
+      "total_open_interest": 5789,
+      "weighted_volume": 169405.5,
+      "total_volume": 347644.0
     },
     {
       "strike": 658.0,
-      "weighted_open_interest": 1309.3,
-      "total_open_interest": 3619,
-      "weighted_volume": 5021.0,
-      "total_volume": 13454.0
+      "weighted_open_interest": 1681.6,
+      "total_open_interest": 3494,
+      "weighted_volume": 148799.5,
+      "total_volume": 304002.0
+    },
+    {
+      "strike": 657.0,
+      "weighted_open_interest": 1470.1,
+      "total_open_interest": 3322,
+      "weighted_volume": 117581.3,
+      "total_volume": 239282.0
     },
     {
       "strike": 656.0,
-      "weighted_open_interest": 1353.4,
-      "total_open_interest": 3796,
-      "weighted_volume": 2682.8,
-      "total_volume": 7428.0
+      "weighted_open_interest": 1666.1,
+      "total_open_interest": 3640,
+      "weighted_volume": 69109.0,
+      "total_volume": 140778.0
     },
     {
       "strike": 655.0,
-      "weighted_open_interest": 3660.7,
-      "total_open_interest": 11979,
-      "weighted_volume": 6418.3,
-      "total_volume": 16941.0
+      "weighted_open_interest": 5249.1,
+      "total_open_interest": 11693,
+      "weighted_volume": 68499.3,
+      "total_volume": 145350.0
+    },
+    {
+      "strike": 651.0,
+      "weighted_open_interest": 1153.6,
+      "total_open_interest": 2370,
+      "weighted_volume": 10198.0,
+      "total_volume": 22668.0
     },
     {
       "strike": 650.0,
-      "weighted_open_interest": 5487.799999999999,
-      "total_open_interest": 17641,
-      "weighted_volume": 4169.5,
-      "total_volume": 14892.0
+      "weighted_open_interest": 7825.3,
+      "total_open_interest": 16506,
+      "weighted_volume": 21818.8,
+      "total_volume": 53779.0
     },
     {
       "strike": 647.0,
-      "weighted_open_interest": 1300.3,
-      "total_open_interest": 4080,
-      "weighted_volume": 583.6,
-      "total_volume": 2226.0
+      "weighted_open_interest": 1940.0,
+      "total_open_interest": 4625,
+      "weighted_volume": 3818.1,
+      "total_volume": 9956.0
     },
     {
       "strike": 645.0,
-      "weighted_open_interest": 3748.3999999999996,
-      "total_open_interest": 11803,
-      "weighted_volume": 1071.8,
-      "total_volume": 3780.0
+      "weighted_open_interest": 5343.5,
+      "total_open_interest": 11692,
+      "weighted_volume": 5454.0,
+      "total_volume": 13042.0
+    },
+    {
+      "strike": 642.0,
+      "weighted_open_interest": 1084.6,
+      "total_open_interest": 2429,
+      "weighted_volume": 1793.4,
+      "total_volume": 4927.0
     },
     {
       "strike": 640.0,
-      "weighted_open_interest": 11087.2,
-      "total_open_interest": 36411,
-      "weighted_volume": 558.9,
-      "total_volume": 1905.0
+      "weighted_open_interest": 17695.3,
+      "total_open_interest": 35896,
+      "weighted_volume": 2496.0,
+      "total_volume": 7975.0
+    },
+    {
+      "strike": 635.0,
+      "weighted_open_interest": 3642.9,
+      "total_open_interest": 7790,
+      "weighted_volume": 1032.9,
+      "total_volume": 2944.0
     }
   ],
-  "refreshed_at_ny": "2026-12-30T18:48:17.039420-05:00"
+  "refreshed_at_ny": "2026-12-31T15:40:23.447528-05:00"
 }
